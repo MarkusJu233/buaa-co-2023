@@ -1,0 +1,28 @@
+Command line:
+   mips_txt_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  53884
+
+Sat Dec 07 17:04:48 2024
+
+
+ Elaboration Time: 0.078125 sec
+
+ Current Memory Usage: 5671.12 Meg
+
+ Total Signals          : 594
+ Total Nets             : 3177
+ Total Signal Drivers   : 382
+ Total Blocks           : 21
+ Total Primitive Blocks : 18
+ Total Processes        : 400
+ Total Traceable Variables  : 58
+ Total Scalar Nets and Variables : 267365
+
+ Total Simulation Time: 0.109375 sec
+
+ Current Memory Usage: 5671.12 Meg
+
+Sat Dec 07 17:04:55 2024
+

@@ -1,0 +1,28 @@
+Command line:
+   MDU_tb_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  54262
+
+Sat Dec 07 17:08:41 2024
+
+
+ Elaboration Time: 0.0625 sec
+
+ Current Memory Usage: 5823.45 Meg
+
+ Total Signals          : 33
+ Total Nets             : 505
+ Total Signal Drivers   : 22
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 26
+ Total Traceable Variables  : 29
+ Total Scalar Nets and Variables : 757
+
+ Total Simulation Time: 0.078125 sec
+
+ Current Memory Usage: 5823.45 Meg
+
+Sat Dec 07 17:09:23 2024
+

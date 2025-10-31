@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: This is an internal file that has been generated
+     by the Xilinx ISE software.  Any direct editing or
+     changes made to this file may result in unpredictable
+     behavior or data corruption.  It is strongly advised that
+     users do not edit the contents of this file. -->
+<messages>
+<msg type="warning" file="HDLCompiler" num="687" delta="unknown" >"E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\tmp\tb.v" Line 4: Illegal redeclaration of module &lt;<arg fmt="%s" index="1">tb</arg>&gt;.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\D_tier.v" Line 67: Port <arg fmt="%s" index="1">imm</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\D_tier.v" Line 76: Port <arg fmt="%s" index="1">mem_to_reg</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\E_tier.v" Line 75: Port <arg fmt="%s" index="1">imm</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\E_tier.v" Line 80: Port <arg fmt="%s" index="1">reg_rd</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\M_tier.v" Line 78: Port <arg fmt="%s" index="1">imm</arg> is not connected to this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1016" delta="unknown" >"E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\M_tier.v" Line 83: Port <arg fmt="%s" index="1">reg_rd</arg> is not connected to this instance
+</msg>
+
+</messages>
+

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: This is an internal file that has been generated
+     by the Xilinx ISE software.  Any direct editing or
+     changes made to this file may result in unpredictable
+     behavior or data corruption.  It is strongly advised that
+     users do not edit the contents of this file. -->
+<messages>
+<msg type="error" file="HDLCompiler" num="1511" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\PC.v" Line 27: Mix of blocking and non-blocking assignments to variable &lt;<arg fmt="%s" index="1">status</arg>&gt; is not a recommended coding practice.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1499" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\PC.v" Line 21: Empty module &lt;<arg fmt="%s" index="1">PC</arg>&gt; remains a black box.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1127" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\NPC.v" Line 61: Assignment to <arg fmt="%s" index="1">beq</arg> ignored, since the identifier is never used
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1670" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\IM.v" Line 27: Signal &lt;<arg fmt="%s" index="1">ROM</arg>&gt; in initial block is partially initialized.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1127" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 119: Assignment to <arg fmt="%s" index="1">shamat</arg> ignored, since the identifier is never used
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1127" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 124: Assignment to <arg fmt="%s" index="1">IMM26</arg> ignored, since the identifier is never used
+</msg>
+
+<msg type="error" file="HDLCompiler" num="1511" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\GRF.v" Line 33: Mix of blocking and non-blocking assignments to variable &lt;<arg fmt="%s" index="1">grf</arg>&gt; is not a recommended coding practice.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1499" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\GRF.v" Line 21: Empty module &lt;<arg fmt="%s" index="1">GRF</arg>&gt; remains a black box.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1127" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 152: Assignment to <arg fmt="%s" index="1">Big</arg> ignored, since the identifier is never used
+</msg>
+
+<msg type="error" file="HDLCompiler" num="1511" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DM.v" Line 30: Mix of blocking and non-blocking assignments to variable &lt;<arg fmt="%s" index="1">dm</arg>&gt; is not a recommended coding practice.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1499" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DM.v" Line 21: Empty module &lt;<arg fmt="%s" index="1">DM</arg>&gt; remains a black box.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="413" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\MUX8_5.v" Line 34: Result of <arg fmt="%d" index="1">32</arg>-bit expression is truncated to fit in <arg fmt="%d" index="2">5</arg>-bit target.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1127" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\MUX8_5.v" Line 34: Assignment to <arg fmt="%s" index="1">O</arg> ignored, since the identifier is never used
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="1499" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\MUX8_5.v" Line 21: Empty module &lt;<arg fmt="%s" index="1">MUX8_5</arg>&gt; remains a black box.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="634" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 56: Net &lt;<arg fmt="%s" index="1">GRFA3[4]</arg>&gt; does not have a driver.
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="552" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 88: Input port <arg fmt="%s" index="1">I2[31]</arg> is not connected on this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="552" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 177: Input port <arg fmt="%s" index="1">I3[4]</arg> is not connected on this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="552" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 194: Input port <arg fmt="%s" index="1">I4[31]</arg> is not connected on this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="552" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 209: Input port <arg fmt="%s" index="1">I1[31]</arg> is not connected on this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="552" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 229: Input port <arg fmt="%s" index="1">I2[31]</arg> is not connected on this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="552" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 244: Input port <arg fmt="%s" index="1">I1[31]</arg> is not connected on this instance
+</msg>
+
+<msg type="warning" file="HDLCompiler" num="552" delta="new" >"E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 257: Input port <arg fmt="%s" index="1">I1[31]</arg> is not connected on this instance
+</msg>
+
+</messages>
+

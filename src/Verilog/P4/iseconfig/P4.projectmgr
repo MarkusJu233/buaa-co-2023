@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--This is an ISE project configuration file.-->
+<!--It holds project specific layout data for the projectmgr plugin.-->
+<!--Copyright (c) 1995-2009 Xilinx, Inc.  All rights reserved.-->
+<Project version="2" owner="projectmgr" name="P4" >
+   <!--This is an ISE project configuration file.-->
+   <ItemView engineview="SynthesisOnly" guiview="Source" compilemode="AutoCompile" >
+      <ClosedNodes>
+         <ClosedNodesVersion>2</ClosedNodesVersion>
+         <ClosedNode>/DataPath E:|co-eda-vm|hw|Verilog|P4|DataPath.v</ClosedNode>
+         <ClosedNode>/DataPath E:|co-eda-vm|hw|Verilog|P4|DataPath.v/uut - NPC</ClosedNode>
+         <ClosedNode>/P4_cpu E:|co-eda-vm|hw|Verilog|P4|P4_cpu.v/dp - DataPath/npc - NPC</ClosedNode>
+         <ClosedNode>/mips E:|co-eda-vm|hw|Verilog|P4|code|mips.v</ClosedNode>
+         <ClosedNode>/mips E:|co-eda-vm|hw|Verilog|P4|code|mips.v/con - Contorl</ClosedNode>
+         <ClosedNode>/mips E:|co-eda-vm|hw|Verilog|P4|code|mips.v/dp - DataPath/npc - NPC</ClosedNode>
+         <ClosedNode>/mips E:|co-eda-vm|hw|Verilog|P4|mips.v/dp - DataPath/npc - NPC</ClosedNode>
+      </ClosedNodes>
+      <SelectedItems>
+         <SelectedItem>alu - ALU (E:/co-eda-vm/hw/Verilog/P4/code/ALU.v)</SelectedItem>
+      </SelectedItems>
+      <ScrollbarPosition orientation="vertical" >0</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" >000000ff000000000000000100000001000000000000000000000000000000000202000000010000000100000064000000ab000000020000000000000000000000000200000064ffffffff000000810000000300000002000000ab0000000100000003000000000000000100000003</ViewHeaderState>
+      <UserChangedColumnWidths orientation="horizontal" >true</UserChangedColumnWidths>
+      <CurrentItem>alu - ALU (E:/co-eda-vm/hw/Verilog/P4/code/ALU.v)</CurrentItem>
+   </ItemView>
+   <ItemView engineview="SynthesisOnly" sourcetype="" guiview="Process" >
+      <ClosedNodes>
+         <ClosedNodesVersion>1</ClosedNodesVersion>
+         <ClosedNode>Design Utilities</ClosedNode>
+      </ClosedNodes>
+      <SelectedItems>
+         <SelectedItem/>
+      </SelectedItems>
+      <ScrollbarPosition orientation="vertical" >0</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" >000000ff000000000000000100000001000000000000000000000000000000000000000000000000c9000000010000000100000000000000000000000064ffffffff000000810000000000000001000000c90000000100000000</ViewHeaderState>
+      <UserChangedColumnWidths orientation="horizontal" >false</UserChangedColumnWidths>
+      <CurrentItem/>
+   </ItemView>
+   <ItemView guiview="File" >
+      <ClosedNodes>
+         <ClosedNodesVersion>1</ClosedNodesVersion>
+      </ClosedNodes>
+      <SelectedItems/>
+      <ScrollbarPosition orientation="vertical" >0</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" >000000ff000000000000000100000000000000000100000000000000000000000000000000000003d2000000040101000100000000000000000000000064ffffffff0000008100000000000000040000005000000001000000000000002b0000000100000000000000720000000100000000000002e50000000100000000</ViewHeaderState>
+      <UserChangedColumnWidths orientation="horizontal" >false</UserChangedColumnWidths>
+      <CurrentItem>EXT_16.v</CurrentItem>
+   </ItemView>
+   <ItemView guiview="Library" >
+      <ClosedNodes>
+         <ClosedNodesVersion>1</ClosedNodesVersion>
+         <ClosedNode>work</ClosedNode>
+      </ClosedNodes>
+      <SelectedItems/>
+      <ScrollbarPosition orientation="vertical" >0</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" >000000ff00000000000000010000000000000000010000000000000000000000000000000000000121000000010001000100000000000000000000000064ffffffff000000810000000000000001000001210000000100000000</ViewHeaderState>
+      <UserChangedColumnWidths orientation="horizontal" >false</UserChangedColumnWidths>
+      <CurrentItem>work</CurrentItem>
+   </ItemView>
+   <ItemView engineview="SynthesisOnly" sourcetype="DESUT_VERILOG" guiview="Process" >
+      <ClosedNodes>
+         <ClosedNodesVersion>1</ClosedNodesVersion>
+         <ClosedNode>Configure Target Device</ClosedNode>
+         <ClosedNode>Design Utilities</ClosedNode>
+         <ClosedNode>Implement Design</ClosedNode>
+         <ClosedNode>Synthesize - XST</ClosedNode>
+         <ClosedNode>User Constraints</ClosedNode>
+      </ClosedNodes>
+      <SelectedItems>
+         <SelectedItem></SelectedItem>
+      </SelectedItems>
+      <ScrollbarPosition orientation="vertical" >0</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" >000000ff000000000000000100000001000000000000000000000000000000000000000000000000c9000000010000000100000000000000000000000064ffffffff000000810000000000000001000000c90000000100000000</ViewHeaderState>
+      <UserChangedColumnWidths orientation="horizontal" >false</UserChangedColumnWidths>
+      <CurrentItem></CurrentItem>
+   </ItemView>
+   <ItemView engineview="BehavioralSim" guiview="Source" compilemode="AutoCompile" >
+      <ClosedNodes>
+         <ClosedNodesVersion>2</ClosedNodesVersion>
+         <ClosedNode>/ALU_tb E:|co-eda-vm|hw|Verilog|P4|ALU_tb.v</ClosedNode>
+         <ClosedNode>/AND_tb E:|co-eda-vm|hw|Verilog|P4|AND_tb.v</ClosedNode>
+         <ClosedNode>/CONTORL_tb E:|co-eda-vm|hw|Verilog|P4|CONTORL_tb.v</ClosedNode>
+         <ClosedNode>/CPU_tb E:|co-eda-vm|hw|Verilog|P4|CPU_tb.v</ClosedNode>
+         <ClosedNode>/CPU_tb E:|co-eda-vm|hw|Verilog|P4|CPU_tb.v/uut - P4_cpu/con - Contorl</ClosedNode>
+         <ClosedNode>/CPU_tb E:|co-eda-vm|hw|Verilog|P4|CPU_tb.v/uut - P4_cpu/dp - DataPath/npc - NPC</ClosedNode>
+         <ClosedNode>/Contorl E:|co-eda-vm|hw|Verilog|P4|Contorl.v</ClosedNode>
+         <ClosedNode>/DM_tb E:|co-eda-vm|hw|Verilog|P4|DM_tb.v</ClosedNode>
+         <ClosedNode>/DataPath E:|co-eda-vm|hw|Verilog|P4|DataPath.v</ClosedNode>
+         <ClosedNode>/EXT_16_tb E:|co-eda-vm|hw|Verilog|P4|EXT_16_tb.v</ClosedNode>
+         <ClosedNode>/EXT_16_tb |media|shared|hw|Verilog|P4|EXT_16_tb.v</ClosedNode>
+         <ClosedNode>/GRF_tb E:|co-eda-vm|hw|Verilog|P4|GRF_tb.v</ClosedNode>
+         <ClosedNode>/IM_tb E:|co-eda-vm|hw|Verilog|P4|IM_tb.v</ClosedNode>
+         <ClosedNode>/NPC_tb E:|co-eda-vm|hw|Verilog|P4|NPC_tb.v</ClosedNode>
+         <ClosedNode>/NPC_tb E:|co-eda-vm|hw|Verilog|P4|NPC_tb.v/uut - NPC</ClosedNode>
+         <ClosedNode>/OR_tb E:|co-eda-vm|hw|Verilog|P4|OR_tb.v</ClosedNode>
+         <ClosedNode>/P4_cpu E:|co-eda-vm|hw|Verilog|P4|P4_cpu.v</ClosedNode>
+         <ClosedNode>/PC_tb E:|co-eda-vm|hw|Verilog|P4|PC_tb.v</ClosedNode>
+         <ClosedNode>/PC_tb |media|shared|hw|Verilog|P4|PC_tb.v</ClosedNode>
+         <ClosedNode>/SEL_TB E:|co-eda-vm|hw|Verilog|P4|SEL_TB.v</ClosedNode>
+         <ClosedNode>/datapath_tb E:|co-eda-vm|hw|Verilog|P4|datapath_tb.v</ClosedNode>
+         <ClosedNode>/datapath_tb E:|co-eda-vm|hw|Verilog|P4|datapath_tb.v/uut - DataPath/npc - NPC</ClosedNode>
+         <ClosedNode>/mips_tb E:|co-eda-vm|hw|Verilog|P4|mips_tb.v</ClosedNode>
+         <ClosedNode>/mips_tb E:|co-eda-vm|hw|Verilog|P4|mips_tb.v/uut - mips/con - Contorl</ClosedNode>
+         <ClosedNode>/mips_tb E:|co-eda-vm|hw|Verilog|P4|mips_tb.v/uut - mips/dp - DataPath/npc - NPC</ClosedNode>
+         <ClosedNode>/mux_tb E:|co-eda-vm|hw|Verilog|P4|mux_tb.v</ClosedNode>
+      </ClosedNodes>
+      <SelectedItems>
+         <SelectedItem>mips_tb (E:/co-eda-vm/hw/Verilog/P4/mips_tb.v)</SelectedItem>
+      </SelectedItems>
+      <ScrollbarPosition orientation="vertical" >5</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" >000000ff000000000000000100000001000000000000000000000000000000000202000000010000000100000064000000ef000000020000000000000000000000000200000064ffffffff000000810000000300000002000000ef0000000100000003000000000000000100000003</ViewHeaderState>
+      <UserChangedColumnWidths orientation="horizontal" >true</UserChangedColumnWidths>
+      <CurrentItem>mips_tb (E:/co-eda-vm/hw/Verilog/P4/mips_tb.v)</CurrentItem>
+   </ItemView>
+   <ItemView engineview="BehavioralSim" sourcetype="" guiview="Process" >
+      <ClosedNodes>
+         <ClosedNodesVersion>1</ClosedNodesVersion>
+         <ClosedNode>Design Utilities/Compile HDL Simulation Libraries</ClosedNode>
+      </ClosedNodes>
+      <SelectedItems>
+         <SelectedItem/>
+      </SelectedItems>
+      <ScrollbarPosition orientation="vertical" >0</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" >000000ff000000000000000100000001000000000000000000000000000000000000000000000000c9000000010000000100000000000000000000000064ffffffff000000810000000000000001000000c90000000100000000</ViewHeaderState>
+      <UserChangedColumnWidths orientation="horizontal" >false</UserChangedColumnWidths>
+      <CurrentItem/>
+   </ItemView>
+   <ItemView engineview="BehavioralSim" sourcetype="DESUT_VERILOG" guiview="Process" >
+      <ClosedNodes>
+         <ClosedNodesVersion>1</ClosedNodesVersion>
+      </ClosedNodes>
+      <SelectedItems>
+         <SelectedItem>Simulate Behavioral Model</SelectedItem>
+      </SelectedItems>
+      <ScrollbarPosition orientation="vertical" >0</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" >000000ff000000000000000100000001000000000000000000000000000000000000000000000000c9000000010000000100000000000000000000000064ffffffff000000810000000000000001000000c90000000100000000</ViewHeaderState>
+      <UserChangedColumnWidths orientation="horizontal" >false</UserChangedColumnWidths>
+      <CurrentItem>Simulate Behavioral Model</CurrentItem>
+   </ItemView>
+   <SourceProcessView>000000ff0000000000000002000001460000012001000000060100000002</SourceProcessView>
+   <CurrentView>Behavioral Simulation</CurrentView>
+   <ItemView engineview="SynthesisOnly" sourcetype="DESUT_BMM" guiview="Process" >
+      <ClosedNodes>
+         <ClosedNodesVersion>1</ClosedNodesVersion>
+      </ClosedNodes>
+      <SelectedItems/>
+      <ScrollbarPosition orientation="vertical" >0</ScrollbarPosition>
+      <ScrollbarPosition orientation="horizontal" >0</ScrollbarPosition>
+      <ViewHeaderState orientation="horizontal" />
+      <UserChangedColumnWidths orientation="horizontal" >false</UserChangedColumnWidths>
+      <CurrentItem/>
+   </ItemView>
+</Project>

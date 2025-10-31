@@ -1,0 +1,11 @@
+{
+  "CPU": "E:\\co-eda-vm\\hw\\Verilog\\P6_3\\code",
+  "stdCPU": "P7_Squirrel7ang",
+  "MIPS": "MIPS",
+  "tmp": "tmp",
+  "P": 6,
+  "MarsMaxLine": 5000,
+  "ISEMaxTime":40 ,
+  "tbPath": "",
+  "difflib": true
+}

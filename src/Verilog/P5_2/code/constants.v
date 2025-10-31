@@ -1,0 +1,17 @@
+`define ADD 6'b100000
+`define SUB 6'b100010
+`define ORI 6'b001101
+`define LW 6'b100011
+`define SW 6'b101011
+`define BEQ 6'b000100
+`define JAL 6'b000011
+`define JR 6'b001000
+`define LUI 6'b001111
+`define RTYPE 6'b000000
+`define ADDU 6'b100001
+`define SUBU 6'b100011
+`define CALCU 6'b110011
+`define BRANCH1 6'b101100//选择链接
+`define BRANCH2 6'b101100//清空延迟槽
+`define LOAD1 6'b010101//写31寄存器
+`define LOAD2 6'b111111//写0-15寄存器

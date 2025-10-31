@@ -1,0 +1,6 @@
+{
+    "java_path": "D:\\app\\java\\bin\\java.exe",
+    "circ_file": "P3_单周期cpu.circ",
+    "mips_paths": "MIPS",
+    "logisim_path": "logisim.jar"
+}

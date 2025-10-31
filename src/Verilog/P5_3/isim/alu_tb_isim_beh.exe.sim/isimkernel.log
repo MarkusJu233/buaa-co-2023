@@ -1,0 +1,28 @@
+Command line:
+   alu_tb_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  63233
+
+Mon Dec 02 11:18:22 2024
+
+
+ Elaboration Time: 0.03125 sec
+
+ Current Memory Usage: 5666.77 Meg
+
+ Total Signals          : 24
+ Total Nets             : 304
+ Total Signal Drivers   : 15
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 17
+ Total Traceable Variables  : 25
+ Total Scalar Nets and Variables : 579
+
+ Total Simulation Time: 0.078125 sec
+
+ Current Memory Usage: 5666.77 Meg
+
+Mon Dec 02 11:19:10 2024
+

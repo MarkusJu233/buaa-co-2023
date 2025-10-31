@@ -1,0 +1,415 @@
+`timescale 1ns / 1ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company: 
+// Engineer: 
+// 
+// Create Date:    20:37:14 10/30/2024 
+// Design Name: 
+// Module Name:    P4_cpu 
+// Project Name: 
+// Target Devices: 
+// Tool versions: 
+// Description: 
+//
+// Dependencies: 
+//
+// Revision: 
+// Revision 0.01 - File Created
+// Additional Comments: 
+//
+//////////////////////////////////////////////////////////////////////////////////
+module mips(
+    input clk,
+    input reset
+    );
+
+//-----------------------------------------------//
+//define the api
+
+    //stall
+    wire stall;
+	wire [1:0] MF_CMP1_SEL;
+    wire [1:0] MF_CMP2_SEL;
+    wire [1:0] MF_V1_SEL;
+    wire [1:0] MF_V2_SEL;
+    wire [1:0] MF_DMA_SEL;
+	wire [2:0] M_WriteData_SEL;
+    wire [2:0] W_WriteData_SEL;
+	wire [31:0] M_WriteData;
+	wire [31:0] W_WriteData;
+
+    //PC\NPC\IM
+    wire [31:0] IF;
+    wire [31:0] PCF;
+    wire [31:0] IMA;
+    wire [31:0] NPC;
+    wire [31:0] NPCIMM;
+
+    //D
+    wire [31:0] ID;
+    wire [31:0] PCD;
+    wire [2:0] NPCOP;
+    wire [2:0] SEL7OP;
+
+    //RFR
+    wire [4:0] RFA1;
+    wire [4:0] RFA2;
+    wire [31:0] RFD1;
+    wire [31:0] RFD2;
+    wire ZERO;
+
+    //E
+	wire [31:0] IE;
+	wire [31:0] PCE;
+    wire [31:0] RFD1E;
+    wire [31:0] RFD2E;
+    wire [2:0] ALUOP;
+    wire [2:0] SEL3OP;
+    wire [2:0] SEL4OP;
+    wire EXTOP;
+
+    //ALU
+    wire [31:0] ALUA1;
+    wire [31:0] ALUA2;
+    wire [31:0] ALUOUT;
+
+    //M
+    wire [31:0] IM;
+    wire [31:0] PCM;
+    wire [31:0] RFD2M;
+    wire [31:0] ALUOUTM;
+    wire DMW;
+    wire [2:0] SEL5OP;
+    wire [2:0] SEL6OP;
+
+    //DM
+    wire [31:0] DMADDr;
+    wire [31:0] DMA;
+    wire [31:0] DMD;
+
+    //W
+    wire [31:0] IW;
+    wire [31:0] PCW;
+    wire [31:0] ALUOUTW;
+    wire [31:0] DMDW;
+    wire [2:0] SEL1OP;
+    wire [2:0] SEL2OP;
+    wire RFW;
+
+    //RFW
+    wire [4:0] RFA3;
+    wire [31:0] RFDW;
+
+//-----------------------------------------------//
+//instance the module
+
+	//pipeline
+	pipeline pipeline (
+		.ID(ID), 
+		.IE(IE), 
+		.IM(IM), 
+		.IW(IW), 
+		.stall(stall),
+		.MF_CMP1_SEL(MF_CMP1_SEL),
+		.MF_CMP2_SEL(MF_CMP2_SEL),
+		.MF_V1_SEL(MF_V1_SEL),
+		.MF_V2_SEL(MF_V2_SEL),
+		.MF_DMA_SEL(MF_DMA_SEL),
+		.M_WriteData_SEL(M_WriteData_SEL),
+    	.W_WriteData_SEL(W_WriteData_SEL)
+	);
+
+    //PC\NPC\IM
+    PC pc (
+		.NPC(NPC), 
+		.clk(clk), 
+		.reset(reset), 
+		.PC(PCF)
+	);
+        //SEL7, CHOOSE WHICH TO NPCIMM(1 for jr)
+    MUX8_32 sel7 (
+		.I0(ID), 
+		.I1(cmpa), 
+		.I2(), 
+		.I3(), 
+		.I4(), 
+		.I5(), 
+		.I6(), 
+		.I7(), 
+		.sel(SEL7OP), 
+		.O(NPCIMM)
+	);
+    NPC npc (
+		.PC(PCF), 
+		.IMM(NPCIMM), 
+		.NPCOp(NPCOP), 
+		.Zero(ZERO),
+		.stall(stall), 
+		.NPC(NPC)
+	);
+    IM im (
+		.PC(PCF), 
+		.OUTput(IF)
+	);
+
+    //D
+    D d (
+		.IF(IF), 
+		.PCF(PCF), 
+		.clk(clk), 
+		.rst(reset),
+        .stall(stall), 
+		.NPCOP(NPCOP),
+		.SEL7OP(SEL7OP),
+		.ID(ID),
+		.PCD(PCD)
+	);
+
+    //RFR/RFW、CMP
+    GRF rf (
+		.A1(RFA1), //R
+		.A2(RFA2), //R
+		.A3(RFA3), //W
+		.DW(RFDW), //W
+		.GRFW(RFW), //W
+		.CLK(clk), 
+		.RST(reset), 
+		.PC(PCW),//W 
+		.D1(RFD1), //R
+		.D2(RFD2)//R
+	);
+
+	wire [31:0] cmpa = (MF_CMP1_SEL == 1) ? M_WriteData : 
+					   (MF_CMP1_SEL == 2) ? W_WriteData : 
+					   RFD1;
+	wire [31:0] cmpb = (MF_CMP2_SEL == 1) ? M_WriteData : 
+					   (MF_CMP2_SEL == 2) ? W_WriteData : 
+					   RFD2;
+
+    CMP cmp (
+		.A1(cmpa), 
+		.A2(cmpb), 
+		.ZERO(ZERO), 
+		.BIG(), 
+		.SMALL()
+	);
+
+    //E
+    E e (
+		.ID(ID), 
+		.PCD(PCD), 
+		.RFD1(cmpa), 
+		.RFD2(cmpb), 
+		.clk(clk), 
+		.rst(reset),
+        .stall(stall), 
+		.IE(IE), 
+		.PCE(PCE), 
+		.SEL3OP(SEL3OP), 
+		.SEL4OP(SEL4OP), 
+		.ALUOP(ALUOP), 
+		.EXTOP(EXTOP), 
+		.RFD1E(RFD1E), 
+		.RFD2E(RFD2E)
+	);
+	assign M_WriteData = (M_WriteData_SEL == 0) ? ALUOUTM :
+						 (M_WriteData_SEL == 1) ? PCM + 8 :
+						 (M_WriteData_SEL == 2) ? {{IM[15:0]},{16{1'b0}}} :
+						 ALUOUTM;
+
+	assign W_WriteData = (W_WriteData_SEL == 0) ? ALUOUTW ://add,sub,ori
+						 (W_WriteData_SEL == 1) ? PCW + 8 ://jal
+						 (W_WriteData_SEL == 2) ? {{IW[15:0]},{16{1'b0}}} ://lui
+						 (W_WriteData_SEL == 3) ? DMDW ://lw
+						 ALUOUTW;
+
+	wire [31:0] V1 = (MF_V1_SEL == 2'b10) ? M_WriteData : 
+        	  		 (MF_V1_SEL == 2'b01) ? W_WriteData : 
+			  		 RFD1E;
+	wire [31:0] V2 = (MF_V2_SEL == 2'b10) ? M_WriteData :
+        	  		 (MF_V2_SEL == 2'b01) ? W_WriteData : 
+			  		 RFD2E;
+    //ALU
+    ALU alu (
+		.A1(ALUA1), 
+		.A2(ALUA2), 
+		.ALUOp(ALUOP), 
+		.D1(ALUOUT)
+	);
+
+    //M
+    M m (
+		.IE(IE), 
+		.PCE(PCE), 
+		.ALUOUT(ALUOUT), 
+		.RFD2(RFD2E), 
+		.clk(clk), 
+		.rst(reset), 
+		.IM(IM), 
+		.PCM(PCM), 
+		.RFD2M(RFD2M), 
+		.ALUOUTM(ALUOUTM), 
+		.SEL5OP(SEL5OP), 
+		.SEL6OP(SEL6OP), 
+		.DMW(DMW)
+	);
+
+
+	wire [31:0] content = (MF_DMA_SEL == 1) ? W_WriteData :
+						  DMA;
+    //DM
+    DM dm (
+		.ADDr(DMADDr), 
+		.A(content), 
+		.DMW(DMW), 
+		.CLK(clk), 
+		.RST(reset), 
+		.PC(PCM), 
+		.D(DMD)
+	);
+
+    //W
+    W w (
+		.IM(IM), 
+		.PCM(PCM), 
+		.ALUOUT(ALUOUTM), 
+		.DMD(DMD), 
+		.clk(clk), 
+		.rst(reset), 
+		.IW(IW), 
+		.PCW(PCW), 
+		.ALUOUTW(ALUOUTW), 
+		.DMDW(DMDW), 
+		.SEL1OP(SEL1OP), 
+		.SEL2OP(SEL2OP), 
+		.RFW(RFW)
+	);
+
+//-----------------------------------------------//
+//connect the datapath
+
+//TO PC\NPC\IM
+    //if you need to change, please do it in the instance of pc\npc\im
+
+//TO D
+    //if you need to change, please do it in the instance of d
+
+//TO RFR
+    //handel the instruction;
+    wire [4:0] rs = ID[25:21];
+    wire [4:0] rt = ID[20:16];
+
+    assign RFA1 = rs;
+    assign RFA2 = rt;
+
+//TO E
+    //if you need to change, please do it in the instance of d
+
+//TO ALU
+    //SEL3, CHOOSE WHICH TO ALUA1
+    MUX8_32 sel3 (
+		.I0(V1), 
+		.I1(), 
+		.I2(), 
+		.I3(), 
+		.I4(), 
+		.I5(), 
+		.I6(), 
+		.I7(), 
+		.sel(SEL3OP), 
+		.O(ALUA1)
+	);
+        //SEL4, CHOOSE WHICH TO ALUA2
+        //extend_the_imm16
+    wire[31:0] EXT_IMME;
+    wire[15:0] IMM16E = IE[15:0];
+    EXT_16 ext16 (
+	    .IMM(IMM16E), 
+	    .EXTOp(EXTOP), 
+	    .OUTput(EXT_IMME)
+	);
+    MUX8_32 sel4 (
+		.I0(V2), 
+		.I1(EXT_IMME), 
+		.I2(), 
+		.I3(), 
+		.I4(), 
+		.I5(), 
+		.I6(), 
+		.I7(), 
+		.sel(SEL4OP), 
+		.O(ALUA2)
+	);
+
+//TO M
+    //if you need to change, please do it in the instance of M
+
+//TO DM
+    //SEL5, CHOOSE WHICH TO DMADDr
+    MUX8_32 sel5 (
+		.I0(ALUOUTM), 
+		.I1(), 
+		.I2(), 
+		.I3(), 
+		.I4(), 
+		.I5(), 
+		.I6(), 
+		.I7(), 
+		.sel(SEL5OP), 
+		.O(DMADDr)
+	);
+    //SEL6, CHOOSE WHICH TO DMA
+    MUX8_32 sel6 (
+		.I0(RFD2M), 
+		.I1(), 
+		.I2(), 
+		.I3(), 
+		.I4(), 
+		.I5(), 
+		.I6(), 
+		.I7(), 
+		.sel(SEL6OP), 
+		.O(DMA)
+	);
+
+//TO W
+    //if you need to change, please do it in the instance of M
+
+//TO RFW
+    wire [4:0] rtw = IW[20:16];
+    wire [4:0] rdw = IW[15:11];
+    wire [4:0] ra = 31;
+        //SEL1, CHOOSE WHICH TO GRFA3
+    MUX8_5 sel1 (
+		.I0(rdw), 
+		.I1(rtw), 
+		.I2(ra), 
+		.I3(), 
+		.I4(), 
+		.I5(), 
+		.I6(), 
+		.I7(), 
+		.sel(SEL1OP), 
+		.O(RFA3)
+	);
+        //SEL2, CHOOSE WHICH TO DW
+    wire [31:0]lui;
+    wire [15:0] IMM16W = IW[15:0];
+    assign lui = {IMM16W,{16{1'b0}}};
+    wire[31:0] jal = PCW + 8;
+    MUX8_32 sel2 (
+		.I0(ALUOUTW), 
+		.I1(DMDW), 
+		.I2(lui), 
+		.I3(jal), 
+		.I4(), 
+		.I5(), 
+		.I6(), 
+		.I7(), 
+		.sel(SEL2OP), 
+		.O(RFDW)
+	);
+
+
+
+endmodule

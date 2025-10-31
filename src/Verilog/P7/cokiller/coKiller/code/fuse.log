@@ -1,0 +1,64 @@
+Running: E:\app\Xilinx\14.7\ISE_DS\ISE\bin\nt64\unwrapped\fuse.exe -nodebug -prj mips.prj -o mips.exe generated_mips_test 
+ISim P.20131013 (signature 0x7708f090)
+Number of CPUs detected in this system: 20
+Turning on mult-threading, number of parallel sub-compilation jobs: 40 
+Determining compilation order of HDL files
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/ALU.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/alu_tb.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/Bridge.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/constants.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/CP0.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/D.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/E.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/EXT_16.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/EXT_18.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/EXT_26.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/EXT_28.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/generated_mips_test.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/INExtender.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/InsType.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/M.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/MDU.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/MDU_tb.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/mips.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/mips_cpu.v" into library work
+WARNING:HDLCompiler:35 - "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/mips_cpu.v" Line 619: <content> is already implicitly declared earlier.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/mips_tb.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/NPC.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/option.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/OUTExtender.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/P7_standard_timer_2019.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/PC.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/pipeline.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/RF.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/W.v" into library work
+Starting static elaboration
+WARNING:HDLCompiler:1016 - "E:\co-eda-vm\hw\Verilog\P7\cokiller\coKiller\code/mips_cpu.v" Line 255: Port IsMTC0 is not connected to this instance
+Completed static elaboration
+Compiling module pipeline
+Compiling module PC
+Compiling module InsType
+Compiling module D
+Compiling module option
+Compiling module RF
+Compiling module EXT_18
+Compiling module NPC
+Compiling module E
+Compiling module EXT_16
+Compiling module ALU
+Compiling module MDU
+Compiling module M
+Compiling module CP0
+Compiling module INExtender
+Compiling module OUTExtender
+Compiling module W
+Compiling module mips_cpu
+Compiling module Bridge
+Compiling module TC
+Compiling module mips
+Compiling module generated_mips_test
+Time Resolution for simulation is 1ps.
+Compiled 22 Verilog Units
+Built simulation executable mips.exe
+Fuse Memory Usage: 34920 KB
+Fuse CPU Usage: 187 ms

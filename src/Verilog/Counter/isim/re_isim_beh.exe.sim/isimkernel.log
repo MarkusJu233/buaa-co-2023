@@ -1,0 +1,28 @@
+Command line:
+   re_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  46851
+
+Tue Sep 10 00:22:05 2024
+
+
+ Elaboration Time: 0.04 sec
+
+ Current Memory Usage: 183.882 Meg
+
+ Total Signals          : 17
+ Total Nets             : 145
+ Total Signal Drivers   : 13
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 17
+ Total Traceable Variables  : 26
+ Total Scalar Nets and Variables : 485
+
+ Total Simulation Time: 0.05 sec
+
+ Current Memory Usage: 259.383 Meg
+
+Tue Sep 10 00:22:17 2024
+

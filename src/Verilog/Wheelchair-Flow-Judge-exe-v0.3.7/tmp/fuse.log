@@ -1,0 +1,50 @@
+Running: E:\app\Xilinx\14.7\ISE_DS\ISE\bin\nt64\unwrapped\fuse.exe -nodebug -prj files.prj -o mips.exe tb 
+ISim P.20131013 (signature 0x7708f090)
+Number of CPUs detected in this system: 20
+Turning on mult-threading, number of parallel sub-compilation jobs: 40 
+Determining compilation order of HDL files
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\ALU.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\alu_tb.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\constants.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\D.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\DM.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\E.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\EXT_16.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\EXT_18.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\EXT_26.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\EXT_28.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\IM.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\M.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\mips.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\mips_tb.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\NPC.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\option.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\PC.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\pipeline.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\RF.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P5_3\code\W.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\Wheelchair-Flow-Judge-exe-v0.3.7\tmp\tb.v" into library work
+Starting static elaboration
+Completed static elaboration
+Compiling module pipeline
+Compiling module PC
+Compiling module IM
+Compiling module D
+Compiling module option
+Compiling module RF
+Compiling module EXT_18
+Compiling module NPC
+Compiling module E
+Compiling module EXT_16
+Compiling module ALU
+Compiling module M
+Compiling module DM
+Compiling module W
+Compiling module mips
+Compiling module tb
+Time Resolution for simulation is 1ps.
+Waiting for 1 sub-compilation(s) to finish...
+Compiled 16 Verilog Units
+Built simulation executable mips.exe
+Fuse Memory Usage: 33944 KB
+Fuse CPU Usage: 171 ms

@@ -1,0 +1,61 @@
+Running: E:\app\Xilinx\14.7\ISE_DS\ISE\bin\nt64\unwrapped\fuse.exe -nodebug -prj files.prj -o mips.exe tb 
+ISim P.20131013 (signature 0x7708f090)
+Number of CPUs detected in this system: 20
+Turning on mult-threading, number of parallel sub-compilation jobs: 40 
+Determining compilation order of HDL files
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\ALU.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\bridge.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\const.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\controller.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\CP0.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\CPU.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\D_tier.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\EXT.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\E_tier.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\F_tier.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\GRF.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\MDU.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\MEX.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\mips.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\M_tier.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\nPC.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\splitter.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\tb.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\tb_MDU.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\tb_mips.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\timer.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\W_tier.v" into library work
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\tmp\tb.v" into library work
+WARNING:HDLCompiler:687 - "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\tmp\tb.v" Line 4: Illegal redeclaration of module <tb>.
+Starting static elaboration
+WARNING:HDLCompiler:1016 - "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\D_tier.v" Line 67: Port imm is not connected to this instance
+WARNING:HDLCompiler:1016 - "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\D_tier.v" Line 76: Port mem_to_reg is not connected to this instance
+WARNING:HDLCompiler:1016 - "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\E_tier.v" Line 75: Port imm is not connected to this instance
+WARNING:HDLCompiler:1016 - "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\E_tier.v" Line 80: Port reg_rd is not connected to this instance
+WARNING:HDLCompiler:1016 - "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\M_tier.v" Line 78: Port imm is not connected to this instance
+WARNING:HDLCompiler:1016 - "E:\co-eda-vm\hw\Verilog\P7\Wheelchair-Flow-Judge-exe-v0.5.0\cheng\src\M_tier.v" Line 83: Port reg_rd is not connected to this instance
+Completed static elaboration
+Compiling module nPC
+Compiling module F_tier
+Compiling module splitter
+Compiling module GRF
+Compiling module controller
+Compiling module EXT
+Compiling module D_tier
+Compiling module ALU
+Compiling module MDU
+Compiling module E_tier
+Compiling module CP0
+Compiling module M_tier
+Compiling module W_tier
+Compiling module cpu
+Compiling module MEX
+Compiling module bridge
+Compiling module timer
+Compiling module mips
+Compiling module tb
+Time Resolution for simulation is 1ps.
+Compiled 19 Verilog Units
+Built simulation executable mips.exe
+Fuse Memory Usage: 35068 KB
+Fuse CPU Usage: 296 ms

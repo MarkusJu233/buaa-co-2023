@@ -1,0 +1,28 @@
+Command line:
+   FDRegister_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  8185
+
+Mon Dec 02 23:56:53 2024
+
+
+ Elaboration Time: 0.015625 sec
+
+ Current Memory Usage: 5169.84 Meg
+
+ Total Signals          : 26
+ Total Nets             : 158
+ Total Signal Drivers   : 9
+ Total Blocks           : 2
+ Total Primitive Blocks : 2
+ Total Processes        : 12
+ Total Traceable Variables  : 22
+ Total Scalar Nets and Variables : 308
+
+ Total Simulation Time: 0.046875 sec
+
+ Current Memory Usage: 5169.84 Meg
+
+Mon Dec 02 23:56:59 2024
+

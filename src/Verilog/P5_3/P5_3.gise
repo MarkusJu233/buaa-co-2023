@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<generated_project xmlns="http://www.xilinx.com/XMLSchema" xmlns:xil_pn="http://www.xilinx.com/XMLSchema">
+
+  <!--                                                          -->
+
+  <!--             For tool use only. Do not edit.              -->
+
+  <!--                                                          -->
+
+  <!-- ProjectNavigator created generated project file.         -->
+
+  <!-- For use in tracking generated file and other information -->
+
+  <!-- allowing preservation of process status.                 -->
+
+  <!--                                                          -->
+
+  <!-- Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved. -->
+
+  <version xmlns="http://www.xilinx.com/XMLSchema">11.1</version>
+
+  <sourceproject xmlns="http://www.xilinx.com/XMLSchema" xil_pn:fileType="FILE_XISE" xil_pn:name="P5_3.xise"/>
+
+  <files xmlns="http://www.xilinx.com/XMLSchema">
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="alu_tb_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="alu_tb_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="alu_tb_isim_beh.wdb"/>
+    <file xil_pn:fileType="FILE_LOG" xil_pn:name="fuse.log"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="isim"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_CMD" xil_pn:name="isim.cmd"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_LOG" xil_pn:name="isim.log"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="mips_tb_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="mips_tb_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_INI" xil_pn:name="xilinxsim.ini"/>
+  </files>
+
+  <transforms xmlns="http://www.xilinx.com/XMLSchema">
+    <transform xil_pn:end_ts="1733058147" xil_pn:name="TRAN_copyInitialToAbstractSimulation" xil_pn:start_ts="1733058147">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1733109498" xil_pn:in_ck="-3764627359565491098" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1733109498">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="code/ALU.v"/>
+      <outfile xil_pn:name="code/D.v"/>
+      <outfile xil_pn:name="code/DM.v"/>
+      <outfile xil_pn:name="code/E.v"/>
+      <outfile xil_pn:name="code/EXT_16.v"/>
+      <outfile xil_pn:name="code/EXT_18.v"/>
+      <outfile xil_pn:name="code/EXT_26.v"/>
+      <outfile xil_pn:name="code/EXT_28.v"/>
+      <outfile xil_pn:name="code/IM.v"/>
+      <outfile xil_pn:name="code/M.v"/>
+      <outfile xil_pn:name="code/NPC.v"/>
+      <outfile xil_pn:name="code/PC.v"/>
+      <outfile xil_pn:name="code/RF.v"/>
+      <outfile xil_pn:name="code/W.v"/>
+      <outfile xil_pn:name="code/alu_tb.v"/>
+      <outfile xil_pn:name="code/constants.v"/>
+      <outfile xil_pn:name="code/mips.v"/>
+      <outfile xil_pn:name="code/mips_tb.v"/>
+      <outfile xil_pn:name="code/option.v"/>
+      <outfile xil_pn:name="code/pipeline.v"/>
+    </transform>
+    <transform xil_pn:end_ts="1733109498" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="-3223021036426798962" xil_pn:start_ts="1733109498">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1733109498" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="1616125735414933420" xil_pn:start_ts="1733109498">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1733058147" xil_pn:name="TRAN_regenerateCoresSim" xil_pn:prop_ck="-4337309154476977420" xil_pn:start_ts="1733058147">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1733109498" xil_pn:in_ck="-3764627359565491098" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1733109498">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="code/ALU.v"/>
+      <outfile xil_pn:name="code/D.v"/>
+      <outfile xil_pn:name="code/DM.v"/>
+      <outfile xil_pn:name="code/E.v"/>
+      <outfile xil_pn:name="code/EXT_16.v"/>
+      <outfile xil_pn:name="code/EXT_18.v"/>
+      <outfile xil_pn:name="code/EXT_26.v"/>
+      <outfile xil_pn:name="code/EXT_28.v"/>
+      <outfile xil_pn:name="code/IM.v"/>
+      <outfile xil_pn:name="code/M.v"/>
+      <outfile xil_pn:name="code/NPC.v"/>
+      <outfile xil_pn:name="code/PC.v"/>
+      <outfile xil_pn:name="code/RF.v"/>
+      <outfile xil_pn:name="code/W.v"/>
+      <outfile xil_pn:name="code/alu_tb.v"/>
+      <outfile xil_pn:name="code/constants.v"/>
+      <outfile xil_pn:name="code/mips.v"/>
+      <outfile xil_pn:name="code/mips_tb.v"/>
+      <outfile xil_pn:name="code/option.v"/>
+      <outfile xil_pn:name="code/pipeline.v"/>
+    </transform>
+    <transform xil_pn:end_ts="1733109500" xil_pn:in_ck="-3764627359565491098" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="-123153812478362293" xil_pn:start_ts="1733109498">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="alu_tb_beh.prj"/>
+      <outfile xil_pn:name="alu_tb_isim_beh.exe"/>
+      <outfile xil_pn:name="fuse.log"/>
+      <outfile xil_pn:name="isim"/>
+      <outfile xil_pn:name="isim.log"/>
+      <outfile xil_pn:name="xilinxsim.ini"/>
+    </transform>
+    <transform xil_pn:end_ts="1733109501" xil_pn:in_ck="-9098018303768926685" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="-1708078684410931730" xil_pn:start_ts="1733109500">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="alu_tb_isim_beh.wdb"/>
+      <outfile xil_pn:name="isim.cmd"/>
+      <outfile xil_pn:name="isim.log"/>
+    </transform>
+  </transforms>
+
+</generated_project>

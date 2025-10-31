@@ -1,0 +1,210 @@
+Release 14.7 - xst P.20131013 (nt64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+--> Parameter TMPDIR set to xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.39 secs
+ 
+--> Parameter xsthdpdir set to xst
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.40 secs
+ 
+--> Reading design: mips.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Parsing
+  3) HDL Elaboration
+  4) HDL Synthesis
+       4.1) HDL Synthesis Report
+  5) Advanced HDL Synthesis
+       5.1) Advanced HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Partition Report
+  8) Design Summary
+       8.1) Primitive and Black Box Usage
+       8.2) Device utilization summary
+       8.3) Partition Resource Summary
+       8.4) Timing Report
+            8.4.1) Clock Information
+            8.4.2) Asynchronous Control Signals Information
+            8.4.3) Timing Summary
+            8.4.4) Timing Details
+            8.4.5) Cross Clock Domains Report
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "mips.prj"
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "mips"
+Output Format                      : NGC
+Target Device                      : xc7a100t-1-csg324
+
+---- Source Options
+Top Module Name                    : mips
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+Safe Implementation                : No
+FSM Style                          : LUT
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+Shift Register Extraction          : YES
+ROM Style                          : Auto
+Resource Sharing                   : YES
+Asynchronous To Synchronous        : NO
+Shift Register Minimum Size        : 2
+Use DSP Block                      : Auto
+Automatic Register Balancing       : No
+
+---- Target Options
+LUT Combining                      : Auto
+Reduce Control Sets                : Auto
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 100000
+Add Generic Clock Buffer(BUFG)     : 32
+Register Duplication               : YES
+Optimize Instantiated Primitives   : NO
+Use Clock Enable                   : Auto
+Use Synchronous Set                : Auto
+Use Synchronous Reset              : Auto
+Pack IO Registers into IOBs        : Auto
+Equivalent register Removal        : YES
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Power Reduction                    : NO
+Keep Hierarchy                     : No
+Netlist Hierarchy                  : As_Optimized
+RTL Output                         : Yes
+Global Optimization                : AllClockNets
+Read Cores                         : YES
+Write Timing Constraints           : NO
+Cross Clock Analysis               : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : Maintain
+Slice Utilization Ratio            : 100
+BRAM Utilization Ratio             : 100
+DSP48 Utilization Ratio            : 100
+Auto BRAM Packing                  : NO
+Slice Utilization Ratio Delta      : 5
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Parsing                                  *
+=========================================================================
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\EXT_18.v" into library work
+Parsing module <EXT_18>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\PC.v" into library work
+Parsing module <PC>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\OR.v" into library work
+Parsing module <OR>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\NPC.v" into library work
+Parsing module <NPC>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\MUX8_5.v" into library work
+Parsing module <MUX8_5>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\MUX8_32.v" into library work
+Parsing module <MUX8_32>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\IM.v" into library work
+Parsing module <IM>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\GRF.v" into library work
+Parsing module <GRF>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\EXT_16.v" into library work
+Parsing module <EXT_16>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\DM.v" into library work
+Parsing module <DM>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\AND.v" into library work
+Parsing module <AND>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\ALU.v" into library work
+Parsing module <ALU>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" into library work
+Parsing module <DataPath>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\Contorl.v" into library work
+Parsing module <Contorl>.
+Analyzing Verilog file "E:\co-eda-vm\hw\Verilog\P4\mips.v" into library work
+Parsing module <mips>.
+
+=========================================================================
+*                            HDL Elaboration                            *
+=========================================================================
+
+Elaborating module <mips>.
+
+Elaborating module <DataPath>.
+
+Elaborating module <PC>.
+ERROR:HDLCompiler:1511 - "E:\co-eda-vm\hw\Verilog\P4\PC.v" Line 27: Mix of blocking and non-blocking assignments to variable <status> is not a recommended coding practice.
+INFO - You can change the severity of this error message to warning using switch -change_error_to_warning "HDLCompiler:1511"
+Module PC remains a blackbox, due to errors in its contents
+WARNING:HDLCompiler:1499 - "E:\co-eda-vm\hw\Verilog\P4\PC.v" Line 21: Empty module <PC> remains a black box.
+
+Elaborating module <MUX8_32>.
+
+Elaborating module <NPC>.
+
+Elaborating module <EXT_18>.
+WARNING:HDLCompiler:1127 - "E:\co-eda-vm\hw\Verilog\P4\NPC.v" Line 61: Assignment to beq ignored, since the identifier is never used
+
+Elaborating module <IM>.
+Reading initialization file \"code.txt\".
+WARNING:HDLCompiler:1670 - "E:\co-eda-vm\hw\Verilog\P4\IM.v" Line 27: Signal <ROM> in initial block is partially initialized.
+WARNING:HDLCompiler:1127 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 119: Assignment to shamat ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 124: Assignment to IMM26 ignored, since the identifier is never used
+
+Elaborating module <GRF>.
+"E:\co-eda-vm\hw\Verilog\P4\GRF.v" Line 51. $display @0: $0 <= 0
+ERROR:HDLCompiler:1511 - "E:\co-eda-vm\hw\Verilog\P4\GRF.v" Line 33: Mix of blocking and non-blocking assignments to variable <grf> is not a recommended coding practice.
+INFO - You can change the severity of this error message to warning using switch -change_error_to_warning "HDLCompiler:1511"
+Module GRF remains a blackbox, due to errors in its contents
+WARNING:HDLCompiler:1499 - "E:\co-eda-vm\hw\Verilog\P4\GRF.v" Line 21: Empty module <GRF> remains a black box.
+
+Elaborating module <ALU>.
+WARNING:HDLCompiler:1127 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 152: Assignment to Big ignored, since the identifier is never used
+
+Elaborating module <DM>.
+"E:\co-eda-vm\hw\Verilog\P4\DM.v" Line 48. $display @0: *0 <= 0
+ERROR:HDLCompiler:1511 - "E:\co-eda-vm\hw\Verilog\P4\DM.v" Line 30: Mix of blocking and non-blocking assignments to variable <dm> is not a recommended coding practice.
+INFO - You can change the severity of this error message to warning using switch -change_error_to_warning "HDLCompiler:1511"
+Module DM remains a blackbox, due to errors in its contents
+WARNING:HDLCompiler:1499 - "E:\co-eda-vm\hw\Verilog\P4\DM.v" Line 21: Empty module <DM> remains a black box.
+
+Elaborating module <MUX8_5>.
+WARNING:HDLCompiler:413 - "E:\co-eda-vm\hw\Verilog\P4\MUX8_5.v" Line 34: Result of 32-bit expression is truncated to fit in 5-bit target.
+WARNING:HDLCompiler:1127 - "E:\co-eda-vm\hw\Verilog\P4\MUX8_5.v" Line 34: Assignment to O ignored, since the identifier is never used
+WARNING:HDLCompiler:1499 - "E:\co-eda-vm\hw\Verilog\P4\MUX8_5.v" Line 21: Empty module <MUX8_5> remains a black box.
+
+Elaborating module <EXT_16>.
+WARNING:HDLCompiler:634 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 56: Net <GRFA3[4]> does not have a driver.
+WARNING:HDLCompiler:552 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 88: Input port I2[31] is not connected on this instance
+WARNING:HDLCompiler:552 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 177: Input port I3[4] is not connected on this instance
+WARNING:HDLCompiler:552 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 194: Input port I4[31] is not connected on this instance
+WARNING:HDLCompiler:552 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 209: Input port I1[31] is not connected on this instance
+WARNING:HDLCompiler:552 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 229: Input port I2[31] is not connected on this instance
+WARNING:HDLCompiler:552 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 244: Input port I1[31] is not connected on this instance
+WARNING:HDLCompiler:552 - "E:\co-eda-vm\hw\Verilog\P4\DataPath.v" Line 257: Input port I1[31] is not connected on this instance
+
+Elaborating module <Contorl>.
+
+Elaborating module <AND>.
+
+Elaborating module <OR>.
+--> 
+
+Total memory usage is 5449492 kilobytes
+
+Number of errors   :    3 (   0 filtered)
+Number of warnings :   19 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

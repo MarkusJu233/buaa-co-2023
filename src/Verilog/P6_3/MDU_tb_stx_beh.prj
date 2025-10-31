@@ -1,0 +1,3 @@
+verilog isim_temp "code/MDU.v"
+verilog isim_temp "code/MDU_tb.v"
+verilog isim_temp "E:/app/Xilinx/14.7/ISE_DS/ISE//verilog/src/glbl.v"

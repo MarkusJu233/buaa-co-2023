@@ -1,0 +1,3 @@
+verilog work "code/ALU.v"
+verilog work "code/alu_tb.v"
+verilog work "E:/app/Xilinx/14.7/ISE_DS/ISE//verilog/src/glbl.v"

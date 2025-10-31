@@ -1,0 +1,1 @@
+xst -intstyle ise -ifn "E:/co-eda-vm/hw/Verilog/P4/mips.xst" -ofn "E:/co-eda-vm/hw/Verilog/P4/mips.syr" 

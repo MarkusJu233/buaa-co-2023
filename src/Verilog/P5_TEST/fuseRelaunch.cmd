@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "E:/co-eda-vm/hw/Verilog/P5_TEST/MIPS_TB_isim_beh.exe" -prj "E:/co-eda-vm/hw/Verilog/P5_TEST/MIPS_TB_beh.prj" "work.MIPS_TB" "work.glbl" 

@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "/media/shared/hw/Verilog/Id_fsm/id_fsm_tb_isim_beh.exe" -prj "/media/shared/hw/Verilog/Id_fsm/id_fsm_tb_beh.prj" "work.id_fsm_tb" "work.glbl" 

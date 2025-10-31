@@ -1,0 +1,11 @@
+{
+  "CPU": "E:\\co-eda-vm\\hw\\Verilog\\P7\\code",
+  "stdCPU": "E:\\co-eda-vm\\hw\\Verilog\\P7\\Wheelchair-Flow-Judge-exe-v0.5.0\\cheng\\src",
+  "MIPS": "MIPS",
+  "tmp": "tmp",
+  "P": 7,
+  "MarsMaxLine": 5000,
+  "ISEMaxTime":40 ,
+  "tbPath": "",
+  "difflib": true
+}
